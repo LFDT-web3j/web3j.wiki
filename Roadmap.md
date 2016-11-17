@@ -5,9 +5,9 @@ There are a number of further enhancements planned over the coming months, these
 
 ## Medium term (Q4 2016-Q2 2017)
 
-### Android port
+### ~~Android port~~ - **Complete**
 
-This will required migration from Bouncy Castle to [Spongy Castle](https://rtyley.github.io/spongycastle/), which should be a simple dependency change and package updates (Spongy Castle uses the same package structure as Bouncy Castle, it's just been renamed).
+~~This will required migration from Bouncy Castle to [Spongy Castle](https://rtyley.github.io/spongycastle/), which should be a simple dependency change and package updates (Spongy Castle uses the same package structure as Bouncy Castle, it's just been renamed).~~
 
 
 ### WebSockets support
