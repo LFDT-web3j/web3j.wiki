@@ -43,4 +43,4 @@ Integration with platforms that work with Ethereum, including:
 
 ### Other blockchain platform integrations
 
-Provide a common platform for integration with multiple blockchain platforms via a common web3j API
+Provide a common platform for integration with multiple blockchain platforms via a common web3j API. Potential candidates include [JP Morgan’s Quorum](https://github.com/jpmorganchase/quorum), and [Tendermint](https://github.com/tendermint/ethermint).
