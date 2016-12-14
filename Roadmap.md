@@ -10,6 +10,10 @@ There are a number of further enhancements planned over the coming months, these
 ~~This will required migration from Bouncy Castle to [Spongy Castle](https://rtyley.github.io/spongycastle/), which should be a simple dependency change and package updates (Spongy Castle uses the same package structure as Bouncy Castle, it's just been renamed).~~
 
 
+### RxJava integration
+
+[RxJava](https://github.com/ReactiveX/RxJava) integration will users of web3j to compose calls to Ethereum clients as asynchronous event based sequences. For further information, refer to the [RxJava documentation](https://github.com/ReactiveX/RxJava/wiki).
+
 ### WebSockets support
 
 Integration with Geth's WebSocket JSON-RPC API.
